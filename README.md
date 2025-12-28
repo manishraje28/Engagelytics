@@ -1,63 +1,70 @@
-# Insightly – Social Media Analytics Dashboard with AI
+# Engagelytics – AI-Powered Social Media Analytics Platform
 
-**Insightly** es una plataforma moderna que centraliza y visualiza tus métricas sociales desde Instagram, TikTok, Facebook y YouTube en un único panel inteligente. Con el poder de la inteligencia artificial.
+Social media creators and businesses rely heavily on engagement metrics to drive visibility and growth, yet performance data remains fragmented, difficult to interpret, and largely underutilized for strategic decision-making. Most existing tools focus on displaying isolated metrics such as likes, comments, and reach, without explaining underlying performance patterns or guiding future content strategy.
 
-Ideal para creadores de contenido, marcas y agencias que buscan entender y optimizar su impacto social.
+**Engagelytics** is an AI-powered social media analytics and content strategy optimization platform that transforms raw engagement data into actionable intelligence. By analyzing post performance across content formats and detecting patterns using agentic AI, Engagelytics enables users to ask natural-language questions, understand what drives engagement, and receive data-driven recommendations on what to post, when to post, and how to optimize content—turning social media analytics into clear, strategic actions rather than assumptions.
 
----
-
-## 🚀 Demo en Vivo
-
-🔗 **[Próximamente disponible](http://your-deployment-url.com)**  
-*Actualmente en desarrollo – versión MVP estará disponible en breve.*
+> ⚠️ **Note:** This project is actively under development. Many features are still being built!
 
 ---
 
-## 🧠 Características Principales
+## 🚀 Live Demo
 
-- 🔐 Sistema de autenticación seguro con Firebase Auth.
-- 🔗 Conexión de múltiples cuentas sociales (Instagram, Facebook, TikTok, YouTube).
-- 📊 Dashboard con visualizaciones en tiempo real (seguidores, engagement, crecimiento).
-- 🧠 Análisis inteligente mediante IA (OpenAI API).
-- 📅 Comparación de métricas semanales/mensuales.
-- 📈 Recomendaciones automáticas para mejorar el rendimiento.
-- 🌙 Interfaz responsiva y modo oscuro.
+🔗 **Coming Soon**  
+*Currently in development – MVP version will be available shortly.*
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🧠 Key Features
 
-| Tecnología        | Uso Principal                               |
-|------------------|---------------------------------------------|
-| **Next.js 14**   | Framework React con soporte App Router      |
-| **Firebase**     | Autenticación, Firestore, Functions, Hosting|
-| **Tailwind CSS** | Estilización rápida y responsiva            |
-| **TypeScript**   | Tipado estático para confiabilidad          |
-| **Recharts**     | Visualización de datos                      |
-| **OpenAI API**   | Análisis en lenguaje natural                |
-| **Meta API**     | Datos desde Instagram & Facebook            |
-| **OAuth**        | Conexión segura con redes sociales          |
+- 🔐 Secure authentication system with Firebase Auth
+- 🔗 Connect multiple social accounts (Instagram, Facebook, YouTube)
+- 📊 Real-time dashboard with engagement visualizations
+- 🤖 AI-powered analytics with natural language queries
+- 📈 Content performance pattern detection
+- 💡 Data-driven recommendations for content optimization
+- 🌙 Responsive interface with dark mode support
 
 ---
 
-## 🧪 Instalación Local
+## 🛠️ Tech Stack
 
-1. Clona el repositorio:
+| Technology        | Primary Use                                  |
+|------------------|----------------------------------------------|
+| **Next.js 14**   | React framework with App Router              |
+| **Firebase**     | Authentication & Hosting                     |
+| **Tailwind CSS** | Fast and responsive styling                  |
+| **TypeScript**   | Static typing for reliability                |
+| **Google Genkit**| AI-powered analytics engine                  |
+| **Meta API**     | Data from Instagram & Facebook               |
+| **YouTube API**  | YouTube channel analytics                    |
+| **OAuth 2.0**    | Secure social media connections              |
+
+---
+
+## 🧪 Local Installation
+
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/Nahia-24/insightly-app.git
-cd insightly-app
+git clone https://github.com/manishraje28/Engagelytics.git
+cd Engagelytics
 ```
 
-2. Instala las dependencias:
+2. Install dependencies:
 
 ```bash
 npm install
-# o
-yarn install
 ```
 
-3. Ejecuta el servidor en desarrollo:
+3. Set up environment variables:
+
+```bash
+cp .env.example .env.local
+# Edit .env.local with your Firebase credentials
+```
+
+4. Run the development server:
 
 ```bash
 npm run dev
@@ -65,74 +72,72 @@ npm run dev
 
 ---
 
-## 📁 Estructura de Carpetas
+## 📁 Project Structure
 
 ```
 src/
-├─ app/               # Rutas y páginas (Next.js App Router)
-├─ components/        # Componentes reutilizables
-├─ lib/               # Funciones auxiliares, configuraciones
-├─ hooks/             # Hooks personalizados
-├─ styles/            # Tailwind + estilos globales
-├─ types/             # Tipos globales (TypeScript)
+├── app/              # Routes and pages (Next.js App Router)
+├── components/       # Reusable UI components
+├── lib/              # Utility functions, configurations
+├── hooks/            # Custom React hooks
+├── ai/               # AI flows and Genkit configuration
 ```
 
 ---
 
 ## 📌 Roadmap
 
-- [x] Setup base con Next.js y Firebase  
-- [x] Sistema de logueo y protección de rutas  
-- [x] Dashboard inicial con datos simulados  
-- [ ] Integración real con Meta API (Instagram/Facebook)  
-- [ ] Conexión con YouTube  
-- [ ] Módulo IA para preguntas inteligentes  
-- [ ] Soporte para múltiples redes sociales por usuario  
-- [ ] Despliegue en Vercel o Firebase Hosting  
+- [x] Base setup with Next.js and Firebase
+- [x] Login system and route protection
+- [x] Initial dashboard with UI components
+- [x] AI Style Guide analyzer
+- [x] AI Analyst chat interface
+- [ ] Real integration with Meta API (Instagram/Facebook)
+- [ ] YouTube Analytics integration
+- [ ] Content performance pattern detection
+- [ ] Automated posting recommendations
+- [ ] Multi-account support per user
+- [ ] Deployment to production
 
 ---
 
-## 🌐 Live Deployment
+## 🌐 Deployment
 
-El proyecto será desplegado próximamente en:
+The project will be deployed on:
 
-- **Vercel** – Hosting del frontend  
-- **Firebase Hosting** – Alternativa de backend + frontend  
-- **Supabase / Planetscale** – Almacenamiento externo escalable *(en consideración)*  
+- **Firebase App Hosting** – Full-stack hosting solution
+- **Vercel** – Alternative frontend hosting
 
 ---
 
-## 🤝 Contribuciones
+## 🤝 Contributing
 
-Las contribuciones están abiertas. Si tienes ideas, mejoras o encuentras bugs:
+Contributions are welcome! If you have ideas, improvements, or find bugs:
 
-1. Haz un fork del repositorio  
-2. Crea una rama:  
+1. Fork the repository
+2. Create a branch:
    ```bash
-   git checkout -b feature/nueva-funcionalidad
+   git checkout -b feature/new-feature
    ```
-3. Realiza tus cambios y haz un commit:  
+3. Make your changes and commit:
    ```bash
-   git commit -m "Agrega nueva funcionalidad"
+   git commit -m "Add new feature"
    ```
-4. Sube tu rama:  
+4. Push your branch:
    ```bash
-   git push origin feature/nueva-funcionalidad
+   git push origin feature/new-feature
    ```
-5. Abre un Pull Request 🚀  
+5. Open a Pull Request 🚀
 
 ---
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está bajo la licencia MIT.  
-Consulta el archivo [LICENSE](./LICENSE) para más detalles.
+This project is licensed under the MIT License.
 
 ---
 
-## 👤 Autor
+## 👤 Author
 
-**Nahia M.**  
-GitHub: [@Nahia-24](https://github.com/Nahia-24)
-
-> Proyecto creado con propósito profesional y educativo para mostrar habilidades modernas de desarrollo web fullstack.
+**Manish Raje**  
+GitHub: [@manishraje28](https://github.com/manishraje28)
